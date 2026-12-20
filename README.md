@@ -21,10 +21,13 @@
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,php,laravel" height="32" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, PHP, Laravel" />
 
 **Mobile** &nbsp;
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,firebase" height="32" alt="Kotlin, Android Studio, Flutter, Dart, Firebase" />
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart,firebase" height="32" alt="Kotlin, Java, Android Studio, Flutter, Dart, Firebase" />
+
+**Desktop** &nbsp;
+<img src="https://skillicons.dev/icons?i=java" height="32" alt="Java" /> &nbsp;Java · JavaFX
 
 **Data & DevOps** &nbsp;
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,prisma,docker,linux,azure,git" height="32" alt="MySQL, SQLite, Prisma, Docker, Linux, Azure, Git" />
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,prisma,kafka,docker,linux,azure,git" height="32" alt="MySQL, SQLite, Prisma, Kafka, Docker, Linux, Azure, Git" />
 
 ## 📊 GitHub stats
 
